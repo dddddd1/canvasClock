@@ -90,6 +90,7 @@
 		top: 145px;
 		left: 145px;
 		position: absolute;
+		z-index: 20;
 	}
 
 	#center {
@@ -141,7 +142,7 @@
 
 	#date-info {
 		position: absolute;
-		top: 50%;
+		top: 65%;
 		left: 50%;
 		transform: translate(-50%, -50%);
 		text-align: center;
@@ -398,9 +399,8 @@
 <body>
 	<div id="clock-container">
 		<div id="box">
-			<div id="chassis">
-				<div id="date-info"></div>
-			</div>
+			<div id="chassis"></div>
+			<div id="date-info"></div>
 			<div id="needle">
 				<div id="hours"></div>
 				<div id="minutes"></div>
